@@ -1,5 +1,10 @@
 # RunAS - Privilege Escalation
 
+<p>
+  <img src="assets/AI Security Tested.png" width="100" alt="AI Error Tested">
+  <img src="assets/AI Error Testet.png" width="100" alt="AI Security Validated">
+</p>
+
 `runas` is a Rust utility that provides an authentication front-end, with optional backend, for running commands with elevated privileges on trusted, personal systems. Its goal is to do one thing well: verify the caller and hand off execution to a reliable backend rather than attempt to become a full policy engine like `sudo`, for hardware that does not require that sort of control.
 
 ## Key ideas
